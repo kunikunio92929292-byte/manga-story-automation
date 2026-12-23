@@ -10,6 +10,22 @@
 - 管理画面: 日本語
 - 将来: 英語など複数言語に対応できる設計
 
+## 現在の機能
+- 制作予定動画の一覧とステータス管理（ブラウザ上の一時状態）
+- Shorts / 長尺を選択してAI台本を生成
+- 生成した台本を画面上で編集・コピー
+- OpenAI APIキーはサーバー側でのみ利用
+
+## Vercelの環境変数
+Vercelプロジェクトの Settings → Environment Variables に以下を登録してください。
+
+| Key | Value |
+| --- | --- |
+| OPENAI_API_KEY | OpenAI APIキー |
+| OPENAI_MODEL | 任意。省略時は gpt-4.1-mini |
+
+登録後は必ず Redeploy してください。APIキーをコードやGitHubに書き込まないでください。
+
 ## 開発ロードマップ
 1. 制作管理ダッシュボード
 2. 作品・話数・動画企画の管理
